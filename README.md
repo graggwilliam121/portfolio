@@ -1,7 +1,7 @@
 # Portfolio — William Gragg
 
 Research, experience and leadership portfolio.
-B.S. Bioengineering, Cell and Bioprocesses track, FAMU-FSU College of Engineering.
+B.S. Cell and Bioprocess Engineering, FAMU-FSU College of Engineering.
 
 Live site: https://graggwilliam121.github.io/portfolio/
 
